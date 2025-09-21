@@ -1,0 +1,41 @@
+/**
+ * This file was generated automatically by Supernova.io and should not be changed manually.
+ * To modify the format or content of this file, please contact your design system team. 
+ */
+
+:root {
+  --tm-color-brand-50: #eceffe;
+  --tm-color-brand-100: #ccd4ff;
+  --tm-color-brand-200: #768bff;
+  --tm-color-brand-300: #3759ed;
+  --tm-color-brand-400: #2648ff;
+  --tm-color-brand-500: #182da1;
+  --tm-color-neutral-50: #ffffff;
+  --tm-color-neutral-100: #f1f1f1;
+  --tm-color-neutral-200: #f5f5f5;
+  --tm-color-neutral-300: #d9d9d9;
+  --tm-color-neutral-400: #a3a3a3;
+  --tm-color-neutral-500: #4a4a4a;
+  --tm-color-neutral-600: #000000;
+  --tm-color-success: #ffffff;
+  --tm-color-warning: #ffffff;
+  --tm-color-error: #ffffff;
+  --tm-color-info: #ffffff;
+  --tm-color-bg-page: var(--tm-color-neutral-100);
+  --tm-color-bg-surface-default: var(--tm-color-neutral-50);
+  --tm-color-bg-surface-hover: var(--tm-color-neutral-100);
+  --tm-color-bg-brand-default: var(--tm-color-brand-400);
+  --tm-color-bg-brand-hover: var(--tm-color-brand-500);
+  --tm-color-bg-selection-default: var(--tm-color-neutral-100);
+  --tm-color-bg-selection-hover: var(--tm-color-brand-50);
+  --tm-color-bg-selection-active: var(--tm-color-brand-100);
+  --tm-color-content-primary: var(--tm-color-neutral-600);
+  --tm-color-content-secondary: var(--tm-color-neutral-500);
+  --tm-color-content-on-brand: var(--tm-color-neutral-50);
+  --tm-color-content-brand: var(--tm-color-brand-400);
+  --tm-color-border-default: var(--tm-color-neutral-300);
+  --tm-color-border-brand: var(--tm-color-brand-400);
+  --tm-color-border-selection-default: var(--tm-color-neutral-300);
+  --tm-color-border-selection-hover: var(--tm-color-brand-100);
+  --tm-color-border-selection-active: var(--tm-color-brand-400);
+}

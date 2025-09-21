@@ -1,0 +1,19 @@
+/**
+ * This file was generated automatically by Supernova.io and should not be changed manually.
+ * To modify the format or content of this file, please contact your design system team. 
+ */
+
+.theme-dark {
+  --tm-typography-heading-2-xl: var(--tm-string-typography-weight-bold) var(--tm-dimension-typography-heading-2xl)/110% var(--tm-string-typography-font-family-primary);
+  --tm-typography-heading-xl: var(--tm-string-typography-weight-bold) var(--tm-dimension-typography-heading-xl)/115% var(--tm-string-typography-font-family-primary);
+  --tm-typography-heading-lg: var(--tm-string-typography-weight-semi-bold) var(--tm-dimension-typography-heading-lg)/120% var(--tm-string-typography-font-family-primary);
+  --tm-typography-heading-md: var(--tm-string-typography-weight-semi-bold) var(--tm-dimension-typography-heading-md)/120% var(--tm-string-typography-font-family-primary);
+  --tm-typography-heading-sm: var(--tm-string-typography-weight-medium) var(--tm-dimension-typography-heading-sm)/130% var(--tm-string-typography-font-family-primary);
+  --tm-typography-heading-xs: var(--tm-string-typography-weight-medium) var(--tm-dimension-typography-heading-xs)/130% var(--tm-string-typography-font-family-primary);
+  --tm-typography-body-lg: var(--tm-string-typography-weight-regular) var(--tm-dimension-typography-body-lg)/150% var(--tm-string-typography-font-family-secondary);
+  --tm-typography-body-md: var(--tm-string-typography-weight-regular) var(--tm-dimension-typography-body-md)/150% var(--tm-string-typography-font-family-secondary);
+  --tm-typography-body-sm: var(--tm-string-typography-weight-regular) var(--tm-dimension-typography-body-sm)/150% var(--tm-string-typography-font-family-secondary);
+  --tm-typography-labels-button-md: var(--tm-string-typography-weight-medium) var(--tm-dimension-typography-body-lg)/150% var(--tm-string-typography-font-family-primary);
+  --tm-typography-labels-label-sm: var(--tm-string-typography-weight-medium) var(--tm-dimension-typography-body-sm)/150% var(--tm-string-typography-font-family-primary);
+  --tm-typography-labels-caption-sm: var(--tm-string-typography-weight-regular) var(--tm-dimension-typography-body-sm)/150% var(--tm-string-typography-font-family-primary);
+}
