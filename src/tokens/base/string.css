@@ -1,0 +1,19 @@
+/**
+ * This file was generated automatically by Supernova.io and should not be changed manually.
+ * To modify the format or content of this file, please contact your design system team. 
+ */
+
+:root {
+  --tm-string-typography-weight-regular: "regular";
+  --tm-string-typography-font-family-primary: "Inter";
+  --tm-string-typography-weight-medium: "medium";
+  --tm-string-typography-weight-semi-bold: "semiBold";
+  --tm-string-typography-weight-bold: "bold";
+  --tm-string-typography-font-family-secondary: "Roboto";
+  --tm-string-typography-weight-regular: var(--tm-string-typography-weight-regular);
+  --tm-string-typography-font-family-primary: var(--tm-string-typography-font-family-primary);
+  --tm-string-typography-weight-medium: var(--tm-string-typography-weight-medium);
+  --tm-string-typography-weight-semi-bold: var(--tm-string-typography-weight-semi-bold);
+  --tm-string-typography-weight-bold: var(--tm-string-typography-weight-bold);
+  --tm-string-typography-font-family-secondary: var(--tm-string-typography-font-family-secondary);
+}

@@ -1,0 +1,78 @@
+/**
+ * This file was generated automatically by Supernova.io and should not be changed manually.
+ * To modify the format or content of this file, please contact your design system team. 
+ */
+
+:root {
+  --tm-dimension-space-0: 0px;
+  --tm-dimension-space-1: 4px;
+  --tm-dimension-space-2: 8px;
+  --tm-dimension-space-3: 12px;
+  --tm-dimension-space-4: 16px;
+  --tm-dimension-space-5: 20px;
+  --tm-dimension-space-6: 24px;
+  --tm-dimension-space-8: 32px;
+  --tm-dimension-space-10: 40px;
+  --tm-dimension-space-12: 48px;
+  --tm-dimension-space-14: 56px;
+  --tm-dimension-space-16: 64px;
+  --tm-dimension-space-20: 80px;
+  --tm-dimension-radius-xs: 2px;
+  --tm-dimension-radius-sm: 4px;
+  --tm-dimension-radius-md: 8px;
+  --tm-dimension-radius-lg: 12px;
+  --tm-dimension-radius-xl: 16px;
+  --tm-dimension-radius-xxl: 24px;
+  --tm-dimension-typography-scale-01: 12px;
+  --tm-dimension-typography-scale-02: 14px;
+  --tm-dimension-typography-scale-03: 16px;
+  --tm-dimension-typography-scale-04: 20px;
+  --tm-dimension-typography-scale-05: 24px;
+  --tm-dimension-typography-scale-06: 32px;
+  --tm-dimension-typography-scale-07: 40px;
+  --tm-dimension-typography-scale-08: 48px;
+  --tm-dimension-typography-scale-09: 64px;
+  --tm-dimension-typography-scale-10: 80px;
+  --tm-dimension-border-width-sm: 1px;
+  --tm-dimension-border-width-md: 2px;
+  --tm-dimension-border-width-lg: 3px;
+  --tm-dimension-typography-heading-2xl: var(--tm-dimension-typography-scale-10);
+  --tm-dimension-typography-heading-xl: var(--tm-dimension-typography-scale-09);
+  --tm-dimension-typography-heading-lg: var(--tm-dimension-typography-scale-07);
+  --tm-dimension-typography-heading-md: var(--tm-dimension-typography-scale-06);
+  --tm-dimension-typography-heading-sm: var(--tm-dimension-typography-scale-05);
+  --tm-dimension-typography-heading-xs: var(--tm-dimension-typography-scale-04);
+  --tm-dimension-typography-body-lg: var(--tm-dimension-typography-scale-03);
+  --tm-dimension-typography-body-md: var(--tm-dimension-typography-scale-02);
+  --tm-dimension-typography-body-sm: var(--tm-dimension-typography-scale-01);
+  --tm-dimension-size-control-height-sm: var(--tm-dimension-space-8);
+  --tm-dimension-size-control-height-md: var(--tm-dimension-space-10);
+  --tm-dimension-size-control-height-lg: var(--tm-dimension-space-12);
+  --tm-dimension-size-icon-sm: var(--tm-dimension-space-4);
+  --tm-dimension-size-icon-md: var(--tm-dimension-space-5);
+  --tm-dimension-size-icon-lg: var(--tm-dimension-space-6);
+  --tm-dimension-size-icon-xl: var(--tm-dimension-space-8);
+  --tm-dimension-radius-surface: var(--tm-dimension-radius-md);
+  --tm-dimension-radius-pill: var(--tm-dimension-radius-xxl);
+  --tm-dimension-radius-control-sm: var(--tm-dimension-radius-sm);
+  --tm-dimension-radius-control-md: var(--tm-dimension-radius-md);
+  --tm-dimension-radius-control-lg: var(--tm-dimension-radius-lg);
+  --tm-dimension-space-vertical-xs: var(--tm-dimension-space-1);
+  --tm-dimension-space-vertical-sm: var(--tm-dimension-space-2);
+  --tm-dimension-space-vertical-md: var(--tm-dimension-space-3);
+  --tm-dimension-space-vertical-lg: var(--tm-dimension-space-4);
+  --tm-dimension-space-vertical-xl: var(--tm-dimension-space-6);
+  --tm-dimension-space-vertical-2xl: var(--tm-dimension-space-8);
+  --tm-dimension-space-horizontal-xs: var(--tm-dimension-space-1);
+  --tm-dimension-space-horizontal-sm: var(--tm-dimension-space-2);
+  --tm-dimension-space-horizontal-md: var(--tm-dimension-space-3);
+  --tm-dimension-space-horizontal-lg: var(--tm-dimension-space-4);
+  --tm-dimension-space-horizontal-xl: var(--tm-dimension-space-6);
+  --tm-dimension-space-horizontal-2xl: var(--tm-dimension-space-8);
+  --tm-dimension-space-container-padding-sm: var(--tm-dimension-space-4);
+  --tm-dimension-space-container-padding-md: var(--tm-dimension-space-6);
+  --tm-dimension-space-container-padding-lg: var(--tm-dimension-space-8);
+  --tm-dimension-space-section-gap-sm: var(--tm-dimension-space-8);
+  --tm-dimension-space-section-gap-md: var(--tm-dimension-space-12);
+  --tm-dimension-space-section-gap-lg: var(--tm-dimension-space-16);
+}
